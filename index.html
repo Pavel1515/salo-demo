@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SALO — Зрозуміла їжа. Ресторан української кухні в Одесі</title>
+<meta name="description" content="SALO — ресторан зрозумілої української їжі на Італійській, 50 в Одесі. Борщ на копчених ребрах, вареники ручного ліплення, сало власного копчення. Меню, фото, бронювання: 098 023 38 66.">
+<link rel="icon" href="img/logo-dark.png">
+<meta property="og:title" content="SALO — Зрозуміла їжа. Одеса">
+<meta property="og:image" content="img/photos/p52.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"SALO. Зрозуміла їжа","servesCuisine":"Українська","priceRange":"200–400 ₴","telephone":"+380980233866","address":{"@type":"PostalAddress","streetAddress":"вул. Італійська, 50","addressLocality":"Одеса","postalCode":"65000","addressCountry":"UA"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"420"},"sameAs":["https://www.instagram.com/salo_odesa"]}
+</script>
+<style>
+:root{
+  --ink:#1b1d22; --muted:#6b6b6b; --line:#d9d4cc; --paper:#ffffff; --cream:#f6f2ec;
+  --navy:#262b36; --gold:#b08a4a; --red:#b3262d;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --hand:'Caveat',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--paper);line-height:1.7;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 40px;color:#fff;transition:background .35s,padding .35s}
+.nav.solid{background:rgba(27,29,34,.92);backdrop-filter:blur(8px);padding:10px 40px}
+.nav .logo img{height:54px;transition:height .35s}
+.nav.solid .logo img{height:40px}
+.nav .side{display:flex;gap:28px;align-items:center;font-size:13px;letter-spacing:.18em;text-transform:uppercase;flex:1}
+.nav .side.right{justify-content:flex-end}
+.nav .side a{text-decoration:none;opacity:.9}
+.nav .side a:hover{opacity:1;color:#e9d9b8}
+.nav .logo{flex:0 0 auto}
+.burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+
+/* HERO */
+.hero{position:relative;height:100vh;min-height:620px;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,.6) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 20px}
+.hero .kicker{font-size:13px;letter-spacing:.35em;text-transform:uppercase;opacity:.9}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.5vw,86px);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;margin:18px 0 26px}
+.badge{display:inline-grid;place-items:center;width:92px;height:92px;border-radius:50%;background:var(--red);font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.2}
+.badge b{font-family:var(--serif);font-size:30px;font-weight:500;letter-spacing:0;display:block}
+.hero .scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.8}
+
+/* TYPO */
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h2{font-family:var(--serif);font-weight:400;text-transform:uppercase;letter-spacing:.05em;line-height:1.05;font-size:clamp(34px,4.6vw,58px)}
+h2 .gold{color:var(--gold)}
+.lined{display:flex;align-items:center;gap:28px;justify-content:center;text-align:center}
+.lined::before,.lined::after{content:"";height:1px;width:clamp(40px,10vw,120px);background:var(--ink);opacity:.4}
+.link{display:inline-block;font-family:var(--serif);font-size:20px;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:3px;margin-top:22px;transition:color .2s,border-color .2s}
+.link:hover{color:var(--gold);border-color:var(--gold)}
+.center{text-align:center}
+p.lead{max-width:640px;margin:22px auto 0;color:var(--muted)}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.about .txt{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:90px 8%}
+.about .txt p{color:var(--muted);margin-top:18px;max-width:470px}
+.about .pic{position:relative;overflow:hidden}
+.about .pic img{width:100%;height:100%;object-fit:cover}
+
+.info{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:0 0 110px}
+.info .pic{margin:-90px 0 0 16%;width:min(380px,80%);position:relative;z-index:3;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.info .pic img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.info .card{text-align:center;font-size:14px;color:var(--muted);line-height:2}
+.info .card strong{color:var(--ink);font-weight:400}
+
+/* MENU */
+.menu-sec{padding:110px 0 60px;background:var(--cream)}
+.collage{position:relative;height:540px;margin:70px 0 80px}
+.collage .a{position:absolute;left:0;top:0;width:44%;height:420px;object-fit:cover}
+.collage .b{position:absolute;right:6%;top:90px;width:52%;height:450px;object-fit:cover;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.tabs{display:flex;justify-content:center;gap:10px;margin-bottom:22px}
+.tabs button{font-family:var(--serif);font-size:22px;background:none;border:0;border-bottom:1px solid transparent;padding:4px 14px;cursor:pointer;color:var(--muted)}
+.tabs button.on{color:var(--ink);border-color:var(--ink)}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:46px}
+.cats button{font-family:var(--sans);font-size:13px;letter-spacing:.06em;background:#fff;border:1px solid var(--line);border-radius:30px;padding:7px 16px;cursor:pointer;color:var(--ink);transition:.2s}
+.cats button:hover{border-color:var(--ink)}
+.cats button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mcat{margin-bottom:60px;scroll-margin-top:90px}
+.mcat h3{font-family:var(--serif);font-weight:500;font-size:30px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:22px;display:flex;align-items:center;gap:18px}
+.mcat h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.dish{background:#fff;display:flex;flex-direction:column;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.dish:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(0,0,0,.35)}
+.dish img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.dish .b{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.dish .t{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.dish h4{font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.2}
+.dish .p{font-family:var(--serif);font-size:21px;color:var(--gold);white-space:nowrap}
+.dish .d{font-size:14px;color:var(--muted);margin-top:8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 60px}
+.row{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.row .n{font-family:var(--serif);font-size:19px;font-weight:500}
+.row .dots{flex:1}
+.row .p{font-family:var(--serif);font-size:19px;color:var(--gold);white-space:nowrap}
+.row small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:300}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
+
+/* CHEF */
+.chef{padding:120px 0 0}
+.chef-row{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;margin-top:70px}
+.chef-row blockquote{font-family:var(--hand);font-size:clamp(24px,2.4vw,32px);line-height:1.35;padding:0 8% 0 10%;color:#333}
+.chef-row blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:20px}
+.chef-row .pic{position:relative}
+.chef-row .pic img.main{width:100%;height:560px;object-fit:cover}
+.chef-row .pic img.small{position:absolute;left:-14%;bottom:-70px;width:42%;aspect-ratio:1;object-fit:cover;border:10px solid #fff}
+
+/* GALLERY */
+.gal{padding:160px 0 100px}
+.trio{display:grid;grid-template-columns:1fr .8fr 1.3fr;gap:14px;align-items:stretch;margin-bottom:14px}
+.trio img,.masonry img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:opacity .25s}
+.trio img{height:340px}
+.trio img:hover,.masonry img:hover{opacity:.85}
+.masonry{columns:4 240px;column-gap:14px}
+.masonry img{margin-bottom:14px;break-inside:avoid;height:auto}
+.more{display:none}
+.gal.open .more{display:block}
+
+/* RESTAURANT */
+.rest{position:relative;padding:20px 0 0}
+.rest .box{position:relative;z-index:2;background:var(--navy);color:#fff;max-width:1060px;margin:0 auto;padding:70px 8% 64px;text-align:center}
+.rest .box h2{color:var(--gold);white-space:nowrap}
+@media (max-width:600px){.rest .box h2{white-space:normal}.rest .box .lined::before,.rest .box .lined::after{display:none}}
+.rest .box .lined::before,.rest .box .lined::after{background:var(--gold);opacity:.8}
+.rest .box p{color:#c8cad0;max-width:680px;margin:22px auto 0;font-size:15px}
+.rest .box .link{color:#fff;border-color:#fff}
+.rest .wide{margin-top:-60px;height:560px;width:100%;object-fit:cover}
+.feats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:28px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#e9d9b8}
+
+/* CONTACT */
+.contact{display:grid;grid-template-columns:1fr 1fr;min-height:460px}
+.contact iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.85) contrast(1.05)}
+.contact .c{padding:80px 10%;display:flex;flex-direction:column;justify-content:center}
+.contact .c dl{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:14px 26px;font-size:15px}
+.contact dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-top:3px}
+.contact dd a{text-decoration:none;border-bottom:1px solid var(--line)}
+.btn{display:inline-block;margin-top:34px;background:var(--ink);color:#fff;text-decoration:none;padding:15px 34px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;transition:background .2s;align-self:flex-start}
+.btn:hover{background:var(--gold)}
+
+footer{background:var(--ink);color:#c9c9c9;text-align:center;padding:70px 20px 40px;font-size:14px}
+footer img{height:84px;margin:0 auto 26px}
+footer .hr{width:min(420px,80%);height:1px;background:#444;margin:26px auto}
+footer nav{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:#fff}
+footer .copy{margin-top:30px;font-size:12px;color:#777}
+
+/* LIGHTBOX / MODAL */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,12,.92);display:none;align-items:center;justify-content:center;padding:30px}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:92vw;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;padding:10px 18px;opacity:.8}
+.lb button:hover{opacity:1}
+.lb .x{top:10px;right:14px}.lb .prev{left:10px}.lb .next{right:10px}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(10,10,12,.75);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.modal .card{background:#fff;max-width:620px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.modal .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.modal .card .b{padding:28px 32px 34px}
+.modal h4{font-family:var(--serif);font-size:30px;font-weight:500;line-height:1.15}
+.modal .p{font-family:var(--serif);font-size:26px;color:var(--gold);margin:6px 0 14px}
+.modal .d{color:var(--muted);white-space:pre-line}
+.modal .x{position:absolute;top:8px;right:12px;background:rgba(255,255,255,.9);border:0;width:40px;height:40px;border-radius:50%;font-size:24px;cursor:pointer}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .nav{padding:14px 18px}.nav.solid{padding:8px 18px}
+  .nav .side{display:none}
+  .nav .side.open{display:flex;position:fixed;top:60px;left:0;right:0;flex-direction:column;background:rgba(27,29,34,.97);padding:24px;gap:18px}
+  .burger{display:block}
+  .about,.info,.chef-row,.contact{grid-template-columns:1fr}
+  .about .pic{height:420px}
+  .info{padding-bottom:70px}
+  .info .pic{margin:-60px auto 0;width:70%}
+  .collage{height:auto;margin:40px 0}
+  .collage .a,.collage .b{position:static;width:100%;height:280px}
+  .collage .b{margin-top:14px}
+  .list{grid-template-columns:1fr}
+  .chef-row .pic img.main{height:400px}
+  .chef-row .pic img.small{display:none}
+  .chef-row blockquote{padding:0 6% 40px}
+  .trio{grid-template-columns:1fr 1fr}
+  .trio img{height:220px}
+  .trio img:last-child{grid-column:1/3}
+  .gal{padding:90px 0 70px}
+  .rest .wide{height:320px}
+  .contact iframe{min-height:320px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <nav class="side" id="menuL">
+    <a href="#about">Про нас</a>
+    <a href="#menu">Меню</a>
+    <a href="#gallery">Фото</a>
+  </nav>
+  <a class="logo" href="#top" aria-label="SALO"><img src="img/logo-white.png" alt="SALO — зрозуміла їжа"></a>
+  <nav class="side right" id="menuR">
+    <a href="#contact">Контакти</a>
+    <a href="tel:+380980233866">098 023 38 66</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Меню">☰</button>
+</header>
+
+<section class="hero" id="top">
+  <img class="bg" src="img/photos/p52.webp" alt="Бограч у ресторані SALO">
+  <div class="in">
+    <div class="kicker">Ресторан · Одеса · Італійська, 50</div>
+    <h1>Зрозуміла їжа<br>з душею та димком</h1>
+    <div class="badge"><span><b>4.8</b>Google</span></div>
+  </div>
+  <a class="scroll" href="#about" style="text-decoration:none">↓ гортайте</a>
+</section>
+
+<section class="about" id="about">
+  <div class="txt reveal">
+    <div class="eyebrow">Про SALO</div>
+    <h2 style="margin-top:14px">Смак <span class="gold">дитинства</span><br>у кожній тарілці</h2>
+    <p>SALO — це не просто ресторан. Це про любов до їжі й розуміння, про кожну дрібницю, про смак, про турботу про вас — наших людей.</p>
+    <p>Борщ варимо на ребрах власного копчення, вареники ліпимо руками, сало коптимо самі. Без зайвих слів — просто чесна українська кухня, як удома.</p>
+    <a class="link" href="#menu">Подивитися меню</a>
+  </div>
+  <div class="pic"><img src="img/photos/p67.webp" alt="Справжній український борщ" loading="lazy"></div>
+</section>
+
+<div class="wrap">
+  <div class="info">
+    <div class="pic reveal"><img src="img/photos/p40.webp" alt="Команда SALO подає страви в залі" loading="lazy" style="object-position:center 30%"></div>
+    <div class="card reveal">
+      <strong>вул. Італійська, 50, Одеса</strong><br>
+      Щодня · до 22:00<br>
+      Сніданки — до 14:00<br>
+      Середній чек: 200–400 ₴<br>
+      В закладі · з собою · доставка<br>
+      <a class="link" href="tel:+380980233866">Забронювати стіл</a>
+    </div>
+  </div>
+</div>
+
+<section class="rest" id="restaurant">
+  <div class="box reveal">
+    <h2 class="lined">Ресторан SALO</h2>
+    <p>Затишна зала в самому центрі Одеси, на Італійській. Приходьте на неспішний сніданок, бізнес-ланч чи довгу вечерю з друзями. А для вашої команди — корпоративні обіди <a href="https://www.instagram.com/shonaobid.odesa" target="_blank" rel="noopener" style="color:#e9d9b8">@shonaobid.odesa</a>: ті самі руки, та сама кухня, той самий підхід.</p>
+    <div class="feats"><span>Сніданки до 14:00</span><span>Доставка</span><span>Wi-Fi</span><span>Крафтове пиво</span></div>
+    <a class="link" href="#contact">Як нас знайти</a>
+  </div>
+  <img class="wide" src="img/photos/p26.webp" alt="Страви SALO" loading="lazy">
+</section>
+
+<section class="menu-sec" id="menu">
+  <div class="wrap">
+    <h2 class="lined">Меню</h2>
+    <p class="lead center">Наша гордість — страви, що повертають у теплі спогади: борщ із пампушками, банош зі шкварками, деруни, котлета по-київськи та макітра вареників. Ціни актуальні з нашого електронного меню.</p>
+
+    <div class="collage reveal">
+      <img class="a" src="img/photos/p90.webp" alt="Домашні ковбаси та овочі" loading="lazy">
+      <img class="b" src="img/photos/p21.webp" alt="Ребра власного копчення" loading="lazy">
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="on" data-g="food">Кухня</button>
+      <button data-g="drinks">Напої</button>
+    </div>
+    <div class="cats" id="cats"></div>
+    <div id="menuBody"></div>
+    <p class="note">Ціни в гривнях. Повне меню також за QR-кодом у закладі.</p>
+  </div>
+</section>
+
+<section class="chef wrap" id="chef">
+  <div class="center reveal">
+    <h2 class="lined">Слово шефа</h2>
+    <p class="lead">Ми довго думали, радилися з командою, з шефом. Бо якщо робити — то так само чесно, як у SALO. Кожна страва тут — його ідея.</p>
+  </div>
+  <div class="chef-row">
+    <blockquote class="reveal">Я готую так, як готували для мене в дитинстві: просто, ситно і з любов'ю. Їжа має бути зрозумілою — і від неї має ставати тепло.<cite>— Шеф SALO</cite></blockquote>
+    <div class="pic reveal">
+      <img class="main" src="img/photos/p59.webp" alt="Качка з пюре — авторська подача" loading="lazy">
+      <img class="small" src="img/photos/p50.webp" alt="Вареники" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="gal wrap" id="gallery">
+  <div class="trio reveal">
+    <img src="img/photos/p93.webp" alt="Тюлька з картоплею" loading="lazy">
+    <img src="img/photos/p05.webp" alt="Борщ" loading="lazy">
+    <img src="img/photos/p102.webp" alt="Сніданок" loading="lazy">
+  </div>
+  <div class="masonry" id="masonry"></div>
+  <div class="center"><a class="link" href="#" id="moreBtn">Більше фото</a></div>
+</section>
+
+
+<section class="contact" id="contact">
+  <div class="c reveal">
+    <div class="eyebrow">Контакти</div>
+    <h2 style="margin-top:12px">Чекаємо<br>на вас</h2>
+    <dl>
+      <dt>Адреса</dt><dd>вул. Італійська, 50, Одеса, 65000</dd>
+      <dt>Години</dt><dd>Щодня до 22:00 · сніданки до 14:00</dd>
+      <dt>Телефон</dt><dd><a href="tel:+380980233866">+380 (98) 023 38 66</a></dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/salo_odesa" target="_blank" rel="noopener">@salo_odesa</a></dd>
+    </dl>
+    <a class="btn" href="tel:+380980233866">Забронювати стіл</a>
+  </div>
+  <iframe title="SALO на мапі" loading="lazy" src="https://www.google.com/maps?q=SALO,+%D0%86%D1%82%D0%B0%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B0+50,+%D0%9E%D0%B4%D0%B5%D1%81%D0%B0&output=embed"></iframe>
+</section>
+
+<footer>
+  <img src="img/logo-white.png" alt="SALO">
+  вул. Італійська, 50, Одеса<br>
+  Щодня до 22:00 · <a href="tel:+380980233866" style="text-decoration:none">098 023 38 66</a>
+  <div class="hr"></div>
+  <nav><a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#gallery">Фото</a><a href="https://www.instagram.com/salo_odesa" target="_blank" rel="noopener">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=SALO+Італійська+50+Одеса" target="_blank" rel="noopener">Маршрут</a></nav>
+  <div class="copy">© SALO. Зрозуміла їжа</div>
+</footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Закрити">×</button><button class="prev" aria-label="Назад">‹</button><img alt=""><button class="next" aria-label="Далі">›</button></div>
+<div class="modal" id="modal"><div class="card"><button class="x" aria-label="Закрити">×</button><img alt=""><div class="b"><h4></h4><div class="p"></div><div class="d"></div></div></div></div>
+
+<script src="menu-data.js"></script>
+<script>
+// nav
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
+document.getElementById('burger').onclick=()=>{document.getElementById('menuL').classList.toggle('open')};
+document.querySelectorAll('#menuL a').forEach(a=>a.onclick=()=>document.getElementById('menuL').classList.remove('open'));
+
+// menu
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const clean=n=>n.replace(/\s*\(([A-Za-z][^)]*)\)\s*$/,'');      // прибираємо англ. дубль у дужках
+const en=n=>(n.match(/\(([A-Za-z][^)]*)\)\s*$/)||[])[1]||'';
+let group='food';
+function renderMenu(){
+  const cats=MENU.filter(c=>c.g===group);
+  document.getElementById('cats').innerHTML=cats.map((c,i)=>`<button data-i="${i}">${esc(c.c)}</button>`).join('');
+  document.getElementById('menuBody').innerHTML=cats.map((c,i)=>{
+    const withPh=c.items.filter(x=>x.i), noPh=c.items.filter(x=>!x.i);
+    return `<div class="mcat" id="mc${i}"><h3>${esc(c.c)}</h3>`+
+      (withPh.length?`<div class="grid">${withPh.map(x=>`<article class="dish" data-k='${MENU.indexOf(c)}|${c.items.indexOf(x)}'><img src="${x.i}" alt="${esc(clean(x.n))}" loading="lazy"><div class="b"><div class="t"><h4>${esc(clean(x.n))}</h4><span class="p">${x.p} ₴</span></div>${x.d?`<div class="d">${esc(x.d)}</div>`:''}</div></article>`).join('')}</div>`:'')+
+      (noPh.length?`<div class="list" style="${withPh.length?'margin-top:22px':''}">${noPh.map(x=>`<div class="row"><div><span class="n">${esc(clean(x.n))}</span>${x.d?`<small>${esc(x.d.split('\n')[0])}</small>`:''}</div><span class="dots"></span><span class="p">${x.p} ₴</span></div>`).join('')}</div>`:'')+
+      `</div>`;
+  }).join('');
+  document.querySelectorAll('#cats button').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('#cats button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    document.getElementById('mc'+b.dataset.i).scrollIntoView({behavior:'smooth'});
+  });
+  document.querySelectorAll('.dish').forEach(d=>d.onclick=()=>{
+    const [ci,ii]=d.dataset.k.split('|').map(Number), x=MENU[ci].items[ii], m=document.getElementById('modal');
+    m.querySelector('img').src=x.i; m.querySelector('h4').textContent=clean(x.n);
+    m.querySelector('.p').textContent=x.p+' ₴'+(en(x.n)?'  ·  '+en(x.n):'');
+    m.querySelector('.d').textContent=x.d; m.classList.add('on');
+  });
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  group=b.dataset.g;renderMenu();
+});
+renderMenu();
+const modal=document.getElementById('modal');
+modal.onclick=e=>{if(e.target===modal||e.target.classList.contains('x'))modal.classList.remove('on')};
+
+// gallery
+const photos=['p01','p69','p13','p91','p03','p20','p37','p71','p09','p30','p14','p92','p02','p66','p33','p45','p18','p99','p06','p35','p41','p70','p12','p100','p23','p29','p68','p31','p94','p04','p46','p32','p96','p38','p101','p08','p97'];
+const mas=document.getElementById('masonry');
+mas.innerHTML=photos.map((p,i)=>`<img class="${i>=12?'more':''}" src="img/photos/${p}.webp" alt="Страви SALO" loading="lazy">`).join('');
+document.getElementById('moreBtn').onclick=e=>{e.preventDefault();const g=document.getElementById('gallery');g.classList.toggle('open');e.target.textContent=g.classList.contains('open')?'Згорнути':'Більше фото'};
+const lb=document.getElementById('lb'),lbImg=lb.querySelector('img');let list=[],cur=0;
+function show(i){cur=(i+list.length)%list.length;lbImg.src=list[cur].src}
+document.querySelectorAll('.trio img,.masonry img').forEach(img=>img.onclick=()=>{list=[...document.querySelectorAll('.trio img,.masonry img')].filter(x=>x.offsetParent);show(list.indexOf(img));lb.classList.add('on')});
+lb.querySelector('.prev').onclick=()=>show(cur-1);lb.querySelector('.next').onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('x'))lb.classList.remove('on')};
+addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('on');modal.classList.remove('on')}if(lb.classList.contains('on')){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)}});
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
